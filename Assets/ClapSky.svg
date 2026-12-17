@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <title>ClapSky</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".23" y2="1">
+      <stop stop-color="#49caff"/>
+      <stop offset=".53" stop-color="#1488fb"/>
+      <stop offset="1" stop-color="#164bd5"/>
+    </linearGradient>
+    <path id="hand" d="M-19 -10 V-21 a4.5 4.5 0 0 1 9 0 V-9 -31 a4.5 4.5 0 0 1 9 0 V-11 -36 a4.5 4.5 0 0 1 9 0 V-11 -29 a4.5 4.5 0 0 1 9 0 V-3 l5 -6 C28 -16 35 -11 30 -3 L19 15 C15 22 9 25 1 25 C-10 25 -19 16 -19 4 Z"/>
+    <mask id="behind">
+      <rect width="128" height="128" fill="white"/>
+      <use xlink:href="#hand" transform="translate(61 76) rotate(-46)" stroke="black" stroke-width="12" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#sky)"/>
+  <g stroke="white" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <g mask="url(#behind)" opacity=".78">
+      <use xlink:href="#hand" transform="translate(77 70) rotate(-18)"/>
+    </g>
+    <use xlink:href="#hand" transform="translate(61 76) rotate(-46)"/>
+    <path d="M30 29 l5 6 M24 43 l6 1 M44 25 l1 7"/>
+  </g>
+</svg>
